@@ -25,4 +25,4 @@ On macOS or Linux:
 ```bash
 ./todolist
 ```
-GrowthX Off Campus code: RWF7P
+RWF7P
