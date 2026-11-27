@@ -25,4 +25,4 @@ On macOS or Linux:
 ```bash
 ./todolist
 ```
-RWF7P
+RWFF7P
